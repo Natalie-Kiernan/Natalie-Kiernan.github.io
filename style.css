@@ -205,7 +205,6 @@ main {
   max-width: 500px;
   height: 500px;
   display: block;
-  padding-bottom: 1rem;
   box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
 }
 
@@ -315,6 +314,11 @@ main {
   transition:
     transform 0.35s ease,
     filter 0.35s ease;
+}
+
+.gallery-item img.poster-thumbnail {
+  aspect-ratio: 7 / 10;
+  object-fit: contain;
 }
 
 .gallery-item:hover img {
