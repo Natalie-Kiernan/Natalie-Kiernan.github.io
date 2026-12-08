@@ -1,34 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natalie Kiernan - Contact</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header class="header">
-        <h1 class="logo"><a href="index.html">Natalie Kiernan</a></h1>
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html" class="nav-link">Portfolio</a></li>
-                <li class="border"><a href="about.html" class="nav-link">About</a></li>
-                <li><a href="contact.html" class="active cta">Contact</a></li>
-            </ul>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Natalie Kiernan</title>
+    <meta name="description" content="Contact graphic designer and illustrator Natalie Kiernan." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Natalie Kiernan, home">Natalie Kiernan</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation"><span></span><span></span></button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="resume.html">Resumé</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
         </nav>
+      </div>
     </header>
 
-    <main class="contact">
-        <h2>Get in Touch</h2>
-        <p>Interested in working together? Reach out by phone or email.</p>
-        <ul class="contact-list">
-            <li>Phone: <a href="tel:+12032531835">(203) 253-1835</a></li>
-            <li>Email: <a href="mailto:natikier@aol.com">natikier@aol.com</a></li>
-        </ul>
+    <main id="main-content" class="shell">
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h1>Let's work together.</h1>
+        </div>
+        <div>
+          <p>
+            Available for freelance projects, collaborations, and creative
+            opportunities.
+          </p>
+          <ul class="contact-list">
+            <li><a href="mailto:natikier@aol.com"><span>Email</span><span>natikier@aol.com</span></a></li>
+            <li><a href="tel:+12032531835"><span>Phone</span><span>(203) 253-1835</span></a></li>
+          </ul>
+        </div>
+      </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 Natalie Kiernan. All rights reserved.</p>
+    <footer class="site-footer">
+      <div class="footer-inner shell">
+        <p>&copy; 2026 Natalie Kiernan</p>
+        <div class="footer-links"><a href="work.html">Work</a><a href="about.html">About</a><a href="resume.html">Resumé</a></div>
+      </div>
     </footer>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
