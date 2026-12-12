@@ -1,30 +1,90 @@
-# Block major AI training crawlers
+# Natalie Kiernan Portfolio
+# Public search indexing is permitted.
+# AI model-training crawling is disallowed where supported.
+
+# ------------------------------------------------------------
+# General web search and indexing
+# ------------------------------------------------------------
+
+User-agent: *
+Allow: /
+
+
+# ------------------------------------------------------------
+# OpenAI
+# Block model training; retain search discovery.
+# ------------------------------------------------------------
+
 User-agent: GPTBot
 Disallow: /
 
-User-agent: ChatGPT-User
+User-agent: OAI-SearchBot
+Allow: /
+
+
+# ------------------------------------------------------------
+# Anthropic
+# Block model training; retain search and user-directed access.
+# ------------------------------------------------------------
+
+User-agent: ClaudeBot
 Disallow: /
 
-User-agent: PerplexityBot
-Disallow: /
+User-agent: Claude-SearchBot
+Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+# Legacy Anthropic crawler identifiers retained defensively.
 User-agent: Anthropic-ai
 Disallow: /
 
 User-agent: Claude-Web
 Disallow: /
 
+
+# ------------------------------------------------------------
+# Google
+# Opt out of supported generative-AI training/non-Search uses
+# without blocking ordinary Google Search.
+# ------------------------------------------------------------
+
 User-agent: Google-Extended
 Disallow: /
 
-User-agent: FacebookBot
-Disallow: /
+
+# ------------------------------------------------------------
+# Apple
+# Opt out of generative-foundation-model training without
+# blocking ordinary Apple search/discovery.
+# ------------------------------------------------------------
 
 User-agent: Applebot-Extended
 Disallow: /
 
-User-agent: BytesSpider
-Disallow: /
+
+# ------------------------------------------------------------
+# Common Crawl
+# ------------------------------------------------------------
 
 User-agent: CCBot
+Disallow: /
+
+
+# ------------------------------------------------------------
+# Perplexity
+# Allow search discovery.
+# ------------------------------------------------------------
+
+User-agent: PerplexityBot
+Allow: /
+
+
+# ------------------------------------------------------------
+# ByteDance
+# Retain the existing crawler block.
+# ------------------------------------------------------------
+
+User-agent: BytesSpider
 Disallow: /
