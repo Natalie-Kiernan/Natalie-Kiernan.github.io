@@ -3,77 +3,59 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Natalie Kiernan - About</title>
+    <title>About | Natalie Kiernan</title>
+    <meta name="description" content="About graphic designer and illustrator Natalie Kiernan." />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header class="header">
-      <h1 class="logo"><a href="index.html">Natalie Kiernan</a></h1>
-      <nav aria-label="Main navigation">
-        <ul>
-          <li><a href="index.html" class="nav-link">Portfolio</a></li>
-          <li class="border">
-            <a href="about.html" class="nav-link" class="active">About</a>
-          </li>
-          <li><a class="cta" href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Natalie Kiernan, home">Natalie Kiernan</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open navigation"><span></span><span></span></button>
+        <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <main>
-      <div class="about">
-        <h2>About Natalie</h2>
-        <div class="about-info">
-          <img
-            class="about-img"
-            src="images/baker-studio-photos-1.jpg"
-            alt="Natalie Kiernan"
-            style="object-fit: contain"
-            image-rendering:
-            -webkit-optimize-contrast;
-            image-rendering:
-            crisp-edges;
-          />
-          <!--         <img
-            class="about-img"
-            src="images/computer-lab.jpeg"
-            alt="Natalie Kiernan"
-          />
--->
-          <div>
-            <p>
-              I'm Natalie, a graphic artist committed to clear, purposeful
-              design and continuous growth in my craft. I'm actively seeking a
-              meaningful internship where I can contribute, learn, and push my
-              skills further through real-world creative challenges.
-            </p>
-            <p>
-              My approach is simple: show up fully, work hard, and deliver
-              design that communicates with intention. I bring a can't-fail
-              attitude, a strong sense of visual problem-solving, and a genuine
-              dedication to producing work that supports the goals of the
-              project and the people behind it.
-            </p>
-            <p>
-              You can explore my portfolio of original graphic design and
-              digital artwork through the menu above. My curriculum vitae and
-              references are available upon request.
-            </p>
-            <!--           <div class="about-info"> 
-            <img
-            class="about-img"
-            src="images/computer-lab.jpeg"
-            alt="Natalie Kiernan"
-
-            />
--->
+    <main id="main-content" class="shell">
+      <div class="about-layout">
+        <figure class="portrait">
+          <img src="images/baker-studio-photos-1.jpg" alt="Portrait of Natalie Kiernan" />
+        </figure>
+        <section class="about-copy" aria-labelledby="about-heading">
+          <p class="eyebrow">About Natalie</p>
+          <h1 id="about-heading">Purposeful design, continuous growth.</h1>
+          <p>
+            I'm Natalie, a graphic designer and illustrator committed to clear,
+            purposeful design and continuous growth in my craft.
+          </p>
+          <p>
+            My approach is simple: show up fully, work hard, and deliver design
+            that communicates with intention. I bring a strong sense of visual
+            problem-solving and a genuine dedication to producing work that
+            supports the goals of the project and the people behind it.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="work.html">View portfolio</a>
+            <a class="button button-secondary" href="contact.html">Contact</a>
           </div>
-        </div>
+        </section>
       </div>
     </main>
 
-    <footer>
-      <p>&copy; 2026 Natalie Kiernan. All rights reserved.</p>
+    <footer class="site-footer">
+      <div class="footer-inner shell">
+        <p>&copy; 2026 Natalie Kiernan</p>
+        <div class="footer-links"><a href="work.html">Work</a><a href="resume.html">Resumé</a><a href="contact.html">Contact</a></div>
+      </div>
     </footer>
+    <script src="script.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a91c5d1f800740bba1d9bc3ff31dff87"}'></script><!-- End Cloudflare Web Analytics -->
   </body>
 </html>
