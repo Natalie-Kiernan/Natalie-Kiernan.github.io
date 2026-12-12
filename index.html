@@ -36,7 +36,6 @@
           <ul>
             <li><a href="work.html">Work</a></li>
             <li><a href="about.html">About</a></li>
-            <li><a href="resume.html">Resumé</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
@@ -64,8 +63,10 @@
         </div>
         <figure class="hero-art">
           <img
-            src="images/Sneaker-Parks.jpg"
-            alt="National Parks poster featuring illustrated sneaker artwork"
+            src="images/SNEAKERS-PARKS-Updated-3-Artboard-4.png"
+            alt="National Parks Nike Poster - Hero Image"
+            data-protected-artwork="true"
+            draggable="false"
             fetchpriority="high"
           />
         </figure>
@@ -77,91 +78,7 @@
           <a class="text-link" href="work.html">View all work</a>
         </header>
 
-        <div class="project-grid">
-          <a class="project-card portrait" href="projects/amoa-museum-schedule.html">
-            <figure class="project-image">
-              <img
-                src="images/AMoA.jpg"
-                alt="Museum schedule poster front"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>AMOA Museum Schedule</h3>
-              <p>Poster / Editorial</p>
-            </div>
-          </a>
-
-          <a class="project-card portrait" href="projects/tea-packaging.html">
-            <figure class="project-image">
-              <img
-                src="images/TEA-01.jpg"
-                alt="Three boxes from a tea packaging system"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>Tea Packaging</h3>
-              <p>Branding / Packaging</p>
-            </div>
-          </a>
-
-          <a class="project-card" href="projects/adventure-awaits.html">
-            <figure class="project-image">
-              <img
-                src="images/Adventure_Awaits-turquios.jpg"
-                alt="Turquoise spread from the Adventure Awaits magazine project"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>Adventure Awaits</h3>
-              <p>Editorial / Typography</p>
-            </div>
-          </a>
-
-          <a class="project-card portrait" href="projects/horror-covers.html">
-            <figure class="project-image">
-              <img
-                src="images/horror-book-covers-shelf.jpg"
-                alt="Three horror book covers presented together"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>Horror Book Covers</h3>
-              <p>Book Design / Illustration</p>
-            </div>
-          </a>
-
-          <a class="project-card" href="projects/national-parks.html">
-            <figure class="project-image">
-              <img
-                src="images/Sneakers-Parks-01.jpg"
-                alt="National Parks poster series"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>National Parks Poster</h3>
-              <p>Poster / Illustration</p>
-            </div>
-          </a>
-
-          <a class="project-card portrait" href="projects/chapel-haven.html">
-            <figure class="project-image">
-              <img
-                src="images/chapel-haven.jpg"
-                alt="Chapel Haven social service flyer"
-                loading="lazy"
-              />
-            </figure>
-            <div class="project-meta">
-              <h3>Chapel Haven</h3>
-              <p>Social Service / Editorial</p>
-            </div>
-          </a>
-        </div>
+        <div class="project-grid" id="selected-work-grid"></div>
 
         <aside class="work-note">
           <h2>Available for creative opportunities</h2>
@@ -188,6 +105,7 @@
         </div>
       </div>
     </footer>
+    <script src="projects-data.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
